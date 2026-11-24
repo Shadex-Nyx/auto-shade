@@ -6,7 +6,7 @@ module.exports = {
     name: "imgbb",
     aliases: ["i"],
     version: "1.9",
-    author: "Azadx69x",
+    author: "Shade",
     countDown: 5,
     role: 0,
     shortDescription: { en: "Convert an image to image URL" },

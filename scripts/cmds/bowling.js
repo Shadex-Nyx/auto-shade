@@ -64,7 +64,7 @@ module.exports = {
     name: "bowling",
     aliases: ["bowl","strike","quilles"],
     version: "2.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "Bowling Royal — 10 frames, strikes, spares, multijoueur, bots IA et paris." },

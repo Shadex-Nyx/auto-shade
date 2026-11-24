@@ -5,7 +5,7 @@ module.exports = {
 	config: {
 		name: "busy",
 		version: "1.6",
-		author: "NTKhang",
+		author: "Shade",
 		countDown: 5,
 		role: 0,
 		description: {

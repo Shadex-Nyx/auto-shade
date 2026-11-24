@@ -823,7 +823,7 @@ module.exports = {
     name: "mafia",
     aliases: [],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "☠️ Gestion d'un empire criminel avec système de chaleur, contacts et territoires." },

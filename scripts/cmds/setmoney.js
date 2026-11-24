@@ -48,7 +48,7 @@ module.exports = {
     name: "setmoney",
     aliases: [],
     version: "2.3",
-    author: "Christus",
+    author: "Shade",
     role: 2,
     description: {
       fr: "🔧 Modifier les données d'un utilisateur (argent, XP, variables personnalisées) – réservé aux administrateurs"

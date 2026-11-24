@@ -836,7 +836,7 @@ module.exports = {
     name: "blackjack",
     aliases: ["bj","blackjackroyal","21"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "★ Blackjack Royal — Jeu de blackjack complet avec IA, split, double, assurance et stats !" },

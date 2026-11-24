@@ -3,7 +3,7 @@ module.exports = {
 		name: "leaveall",
     aliases: ["la"],
 		version: "1.0",
-		author: "Christus",
+		author: "Shade",
 		countDown: 5,
 		role: 6,
 		shortDescription: {

@@ -40,7 +40,7 @@ module.exports = {
     name: "poker",
     aliases: ["texas", "holdem", "pokergame"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: {

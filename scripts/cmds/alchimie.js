@@ -879,7 +879,7 @@ module.exports = {
 		name: "alchimie",
 		aliases: ["grandoeuvre", "goetc", "alchemy"],
 		version: "1.0",
-		author: "Christus",
+		author: "Shade",
 		countDown: 5,
 		role: 0,
 		shortDescription: {

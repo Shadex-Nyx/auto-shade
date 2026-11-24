@@ -9,7 +9,7 @@ module.exports = {
         name: "gem",
         aliases: [],
         version: "2.3",
-        author: "Christus",
+        author: "Shade",
         countDown: 5,
         role: 3,
         description: {

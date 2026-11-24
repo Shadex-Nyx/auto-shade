@@ -1465,7 +1465,7 @@ module.exports = {
 		name: "oracle",
 		aliases: ["runes", "oracledesrunes", "futhark"],
 		version: "1.0",
-		author: "Christus",
+		author: "Shade",
 		countDown: 5,
 		role: 0,
 		shortDescription: {

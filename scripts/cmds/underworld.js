@@ -256,7 +256,7 @@ module.exports = {
     name: "underworld",
     aliases: ["guilde", "medieval", "donjon"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: {

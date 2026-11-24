@@ -66,7 +66,7 @@ module.exports = {
     name: "snakes",
     aliases: ["snake","sel","serpents","snakeladder"],
     version: "2.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "Serpents & Echelles Royal — plateau Canvas sans emojis, multijoueur, bots IA et paris." },

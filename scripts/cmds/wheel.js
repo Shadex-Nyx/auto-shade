@@ -71,7 +71,7 @@ module.exports = {
     name: "wheel",
     aliases: ["roue", "fortune"],
     version: "5.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 0,
     description: {

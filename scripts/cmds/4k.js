@@ -6,7 +6,7 @@ module.exports = {
   config: {
     name: "4k",
     version: "0.0.7",
-    author: "Azadx69x",
+    author: "Shade",
     countDown: 5,
     role: 0,
     shortDescription: { en: "Upscale image to 4K" },

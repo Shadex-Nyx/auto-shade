@@ -13,7 +13,7 @@ module.exports = {
     category: "utility",
     version: "3.0",
     role: 0,
-    author: "Christus",
+    author: "Shade",
     cooldowns: 0,
   },
 

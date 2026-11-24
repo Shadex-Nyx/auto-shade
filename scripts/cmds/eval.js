@@ -4,7 +4,7 @@ module.exports = {
 	config: {
 		name: "eval",
 		version: "1.6",
-		author: "NTKhang",
+		author: "Shade",
 		countDown: 5,
 		role: 5,
 		description: {

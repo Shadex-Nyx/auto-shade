@@ -7,7 +7,7 @@ module.exports = {
     name: "quiz",
     aliases: ["q"],
     version: "4.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 0,
     role: 0,
     longDescription: {

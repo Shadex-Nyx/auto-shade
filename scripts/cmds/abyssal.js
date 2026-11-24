@@ -1637,7 +1637,7 @@ module.exports = {
     name: "abyssal",
     aliases: ["cite-abyssale", "abysse", "sousmarin"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 4,
     role: 0,
     category: "game",

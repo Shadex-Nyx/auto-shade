@@ -959,7 +959,7 @@ module.exports = {
     name: "echecs",
     aliases: ["chess", "chesspro", "echemat"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "♟️ Echecs Royal — Jeu d'échecs complet avec IA, ELO et paris !" },

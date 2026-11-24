@@ -36,7 +36,7 @@ module.exports = {
     name: "set",
     aliases: ["setadmin", "admincmd"],
     version: "2.0",
-    author: "Christus",
+    author: "Shade",
     role: 6,
     description: {
       fr: "🔧 Modifier les données d'un utilisateur (argent, XP, variables personnalisées) – réservé aux administrateurs"

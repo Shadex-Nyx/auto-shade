@@ -10,7 +10,7 @@ module.exports = {
     aliases: ["mj"],
     version: "0.0.9",
     role: 0,
-    author: "Azadx69x",
+    author: "Shade",
     category: "ai",
     cooldowns: 5,
     guide: { en: "Generate midjourney image using a prompt" }

@@ -74,7 +74,7 @@ module.exports = {
     name: "daily",
     aliases: [],
     version: "2.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 0,
     description: {

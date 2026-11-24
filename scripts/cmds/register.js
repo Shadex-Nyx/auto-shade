@@ -4,7 +4,7 @@ module.exports = {
   config: {
     name: "register",
     version: "1.1.1",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 0,
     shortDescription: "Change display name / manage identity",

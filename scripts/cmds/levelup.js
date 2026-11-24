@@ -13,7 +13,7 @@ module.exports = {
     name: "levelup",
     aliases: ["lvup", "setlevel", "setniveau"],
     version: "1.3",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 1,
     description: {

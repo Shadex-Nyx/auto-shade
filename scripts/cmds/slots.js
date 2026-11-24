@@ -886,7 +886,7 @@ module.exports = {
     name: "slots",
     aliases: [],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "Slots Royal - Machine a sous Canvas 5x3, jackpot progressif, free spins, multijoueur." },

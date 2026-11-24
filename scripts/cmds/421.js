@@ -785,7 +785,7 @@ module.exports = {
     name: "421",
     aliases: ["quatrevingtun", "quatredeuxa", "jeu421"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "✦ 421 Royal — Jeu de des francais classique avec bots IA et paris !" },

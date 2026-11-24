@@ -419,7 +419,7 @@ module.exports = {
     name: "rank",
     aliases: ["rk", "classement", "carte"],
     version: "21.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 0,
     description: {

@@ -910,7 +910,7 @@ async function getTargetUser(api, event, args) {
 module.exports = {
   config: {
     name: "pair",
-    author: "Christus",
+    author: "Shade",
     role: 0,
     description: "💕 Pair Royal — Carte de compatibilité amoureuse ultra-designée (10 thèmes)",
     category: "media",

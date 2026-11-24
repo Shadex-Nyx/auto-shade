@@ -861,7 +861,7 @@ module.exports = {
     name: "street",
     aliases: ["hustle", "rue", "ghetto"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: {

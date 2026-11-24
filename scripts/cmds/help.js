@@ -18,7 +18,7 @@ module.exports = {
     name: "help",
     aliases: ["aide"],
     version: "3.1.1",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 0,
     description: {

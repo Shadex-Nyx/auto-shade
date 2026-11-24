@@ -42,7 +42,7 @@ module.exports = {
   config: {
     name: "autodl",
     version: "3.0",
-    author: "Christus",
+    author: "Shade",
     role: 0,
     shortDescription: "Téléchargeur vidéo/média tout-en-un",
     longDescription:

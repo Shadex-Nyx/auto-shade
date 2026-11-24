@@ -57,7 +57,7 @@ module.exports = {
     name: "ttt",
     aliases: ["tictactoe","morpion","xo"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "Tic Tac Toe Cyber — serie en 3 victoires, bot IA minimax, multijoueur, paris." },

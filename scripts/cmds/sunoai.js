@@ -11,7 +11,7 @@ module.exports = {
     name: "sunoai",
     aliases: ["suno"],
     version: "2.9",
-    author: "Christus",
+    author: "Shade",
     countDown: 20,
     role: 0,
     shortDescription: { en: "Generate AI music with Q&A" },

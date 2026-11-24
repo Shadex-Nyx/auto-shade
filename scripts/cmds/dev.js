@@ -6,7 +6,7 @@ module.exports = {
                 name: "developer",
                 aliases: ["dev"],
                 version: "1.0",
-                author: "NeoKEX",
+                author: "Shade",
                 countDown: 5,
                 role: 5,
                 description: {

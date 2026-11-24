@@ -41,7 +41,7 @@ module.exports = {
     name: "dice",
     aliases: ["dicegame", "rolldice", "dg", "dicebet"],
     version: "2.2.4",
-    author: "Christus",
+    author: "Shade",
     role: 0,
     usePrefix: true,
     description: {

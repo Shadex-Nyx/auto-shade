@@ -4,7 +4,7 @@ module.exports = {
 	config: {
 		name: "restart",
 		version: "1.1",
-		author: "NTKhang",
+		author: "Shade",
 		countDown: 5,
 		role: 4,
 		description: {

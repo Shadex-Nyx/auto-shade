@@ -229,7 +229,7 @@ module.exports = {
     name: "fortune",
     aliases: [],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 5,
     role: 0,
     description: { fr: "Tire une carte de destinee illustree, sans aucune utilite reelle." },

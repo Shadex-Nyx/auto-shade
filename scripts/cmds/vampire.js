@@ -1243,7 +1243,7 @@ module.exports = {
 		name: "courdessangs",
 		aliases: ["vampire", "cds", "coursang", "sangs"],
 		version: "1.0",
-		author: "Christus",
+		author: "Shade",
 		countDown: 3,
 		role: 0,
 		category: "rpg",

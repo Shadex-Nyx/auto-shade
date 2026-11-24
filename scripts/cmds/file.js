@@ -51,7 +51,7 @@ module.exports = {
     name: "file",
     aliases: ["explorer", "ls"],
     version: "5.0.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 0,
     role: 4,
     description: {

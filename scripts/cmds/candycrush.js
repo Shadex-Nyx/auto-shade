@@ -129,7 +129,7 @@ module.exports = {
     name: "candycrush",
     aliases: ["cc", "candy"],
     version: "3.2",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: {

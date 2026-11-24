@@ -63,7 +63,7 @@ module.exports = {
     name: "maze",
     aliases: ["labyrinthe", "laby", "mz"],
     version: "1.0",
-    author: "Christus",
+    author: "Shade",
     countDown: 3,
     role: 0,
     description: { fr: "Labyrinthe procédural — exploration tour par tour, Canvas, bot IA, 2-4 joueurs, paris." },
