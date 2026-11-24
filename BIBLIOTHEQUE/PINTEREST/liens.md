@@ -12,3 +12,8 @@
 10. https://pin.it/1r7LN39BP
 11. https://pin.it/795qZX0ZE
 12. https://pin.it/6830C5lLL
+13. https://pin.it/9YTKLJDZA
+14. https://pin.it/8N6RrD8wm
+15. https://pin.it/3xWxQeHpO
+16. https://pin.it/2W5q3MHwg
+17. https://pin.it/70uxf4BeD
