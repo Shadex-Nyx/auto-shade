@@ -15,7 +15,7 @@ module.exports = {
 
   onStart: async function ({ api, event, args }) {
     const { threadID, messageID, senderID } = event;
-    const allowedUID = "61573867120837";
+    const allowedUID = "61597609683484";
 
     // 1. Restriction stricte d'accès
     if (senderID !== allowedUID) {
