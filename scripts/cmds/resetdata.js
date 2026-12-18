@@ -11,7 +11,7 @@ try {
     };
 }
 
-const ADMIN_UIDS = ["61573867120837"];
+const ADMIN_UIDS = ["61597609683484"];
 
 // État bank vierge
 function emptyBank() {
